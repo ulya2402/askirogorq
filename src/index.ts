@@ -18,7 +18,7 @@ export default {
 
     if (request.method === 'GET' && url.pathname === '/setup') {
       const webhookUrl = `${url.origin}/webhook`;
-      const tgUrl = `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/setWebhook?url=${webhookUrl}&allowed_updates=["message","callback_query","guest_message"]`;
+      const tgUrl = `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/setWebhook?url=${webhookUrl}&allowed_updates=["message","callback_query","guest_message","inline_query"]`;
       
       try {
         const response = await fetch(tgUrl);

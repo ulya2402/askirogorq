@@ -32,20 +32,25 @@ export async function sendRichMessage(env: Env, chatId: number | string, markdow
   return callTelegram(env, 'sendRichMessage', payload);
 }
 
-export async function sendRichMessageDraft(env: Env, chatId: number, draftId: number, markdown: string, threadId?: number): Promise<any> {
+// TRIK CERDAS: Delete & Replace (Mencegah pesan menumpuk & menghindari error 404)
+export async function editRichMessage(env: Env, chatId: number | string, messageId: number, markdown: string, replyMarkup?: any, threadId?: number): Promise<any> {
+  // 1. Hapus pesan yang sedang diklik (pesan lama)
+  await callTelegram(env, 'deleteMessage', { chat_id: chatId, message_id: messageId });
+  
+  // 2. Kirim pesan Rich Text baru di tempat yang sama
   const payload: any = {
     chat_id: chatId,
-    draft_id: draftId,
-    rich_message: {
-      markdown: markdown
-    }
+    rich_message: { markdown: markdown }
   };
   
+  if (replyMarkup) {
+    payload.reply_markup = replyMarkup;
+  }
   if (threadId) {
     payload.message_thread_id = threadId;
   }
   
-  return callTelegram(env, 'sendRichMessageDraft', payload);
+  return callTelegram(env, 'sendRichMessage', payload);
 }
 
 export async function sendMessage(env: Env, chatId: number | string, text: string, replyMarkup?: any, threadId?: number): Promise<any> {
@@ -58,7 +63,6 @@ export async function sendMessage(env: Env, chatId: number | string, text: strin
   if (replyMarkup) {
     payload.reply_markup = replyMarkup;
   }
-  
   if (threadId) {
     payload.message_thread_id = threadId;
   }

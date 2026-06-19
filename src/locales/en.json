@@ -4,5 +4,10 @@
   "lang_changed": "Language has been changed to English.",
   "limit_reached": "You have reached your daily limit of 20 messages. Please come back tomorrow (00:00 UTC).",
   "error": "An error occurred. Please try again later.",
-  "limit_info": "📊 **Daily Usage Info**\n\n**Messages Used:** {count}/20\n**Reset In:** {hours}h {minutes}m (at 00:00 UTC)"
+  "btn_limit": "📊 Limit Status",
+"limit_info": "📊 **Daily Usage Report**\n\n📌 **Quota Used:** {count} / 20 messages\n\n🎯 **Remaining Quota:** {remaining} messages\n\n⏱ **Reset Time:**\n\n• In {hours} hours {minutes} minutes\n\n• At 00:00 UTC daily",  "btn_tutorial": "📖 Tutorial",
+  "btn_channel": "📢 My Channel",
+  "btn_lang": "🌐 Change Language",
+  "btn_back": "⬅️ Back",
+  "tutorial_text": "# 📖 ASKIROBOT MANUAL\n\nWelcome to the official user guide. Explore the advanced features below:\n\n## 💬 Private Chat Topics\nI fully support Telegram's Private Topics. You can create multiple custom topics within this chat to split your discussions. Each topic operates with its own independent memory bank.\n\n## 🔍 Guest Mode (Inline)\nType `@askirobot` followed by your question in **ANY** chat or group. You do not need to add me to the group.\n\n## 🧹 Reset Memory\nSend the `/newchat` command at any time. This will completely wipe my context history for the *current active topic* so you can start a fresh conversation."
 }

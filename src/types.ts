@@ -1,7 +1,7 @@
 export interface Env {
   DB: D1Database;
   TELEGRAM_BOT_TOKEN: string;
-  GROQ_API_KEYS: string;
+  GEMINI_API_KEYS: string; // Ganti nama secret
 }
 
 export interface UserRecord {
@@ -18,7 +18,12 @@ export interface ThreadRecord {
   history: string;
 }
 
+// Struktur pesan disesuaikan dengan Gemini API
+export interface MessagePart {
+  text: string;
+}
+
 export interface MessageHistory {
-  role: 'user' | 'assistant' | 'system';
-  content: string;
+  role: 'user' | 'model'; // Gemini menggunakan 'model' alih-alih 'assistant'
+  parts: MessagePart[];
 }

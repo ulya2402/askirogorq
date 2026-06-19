@@ -1,8 +1,14 @@
 {
-  "start": "Halo! Saya AskiRobot. Saya siap menjawab pertanyaan dan membantumu.",
-  "lang_menu": "Pilih bahasa Anda:",
+  "start": "Halo! Aku AskiRobot. Aku siap menjawab pertanyaanmu dan membantumu apa saja.",
+  "lang_menu": "Pilih bahasamu:",
   "lang_changed": "Bahasa berhasil diubah ke Bahasa Indonesia.",
-  "limit_reached": "Kamu telah mencapai batas harian 20 pesan. Silakan kembali besok (00:00 UTC).",
-  "error": "Terjadi kesalahan. Silakan coba lagi nanti.",
-  "limit_info": "📊 **Info Penggunaan Harian**\n\n**Pesan Digunakan:** {count}/20\n**Reset Dalam:** {hours} jam {minutes} menit (pada 00:00 UTC)"
+  "limit_reached": "Kamu sudah mencapai batas harian 20 pesan. Silakan kembali lagi besok (jam 00:00 UTC), ya.",
+  "error": "Waduh, terjadi kesalahan. Coba lagi nanti, ya.",
+  "btn_limit": "📊 Status Limit",
+  "limit_info": "📊 **Laporan Penggunaan Harian**\n\n📌 **Kuota Terpakai:** {count} / 20 pesan\n\n🎯 **Sisa Kuota:** {remaining} pesan\n\n⏱ **Waktu Reset:**\n\n• Dalam {hours} jam {minutes} menit\n\n• Pukul 00:00 UTC setiap hari",
+  "btn_tutorial": "📖 Tutorial",
+  "btn_channel": "📢 Channelku",
+  "btn_lang": "🌐 Ganti Bahasa",
+  "btn_back": "⬅️ Kembali",
+  "tutorial_text": "# 📖 PANDUAN ASKIROBOT\n\nSelamat datang di buku panduan resmi! Yuk, cek fitur-fitur canggih yang bisa kamu pakai:\n\n## 💬 Topik Obrolan Pribadi\nAku mendukung penuh fitur Topik Privat (Topics) dari Telegram. Kamu bisa bikin banyak topik khusus di dalam chat ini supaya obrolan kita nggak tercampur. Setiap topik punya ingatannya sendiri, lho!\n\n## 🔍 Guest Mode (Inline)\nKetik `@askirobot` dilanjutkan dengan pertanyaanmu di grup atau obrolan **MANA AJA**. Kamu nggak perlu repot-repot masukin aku ke dalam grup tersebut.\n\n## 🧹 Reset Ingatan\nKirim perintah `/newchat` kapan aja kamu mau. Ini akan menghapus semua riwayat ingatan obrolan kita khusus di *topik yang sedang aktif* ini, biar kita bisa mulai bahas obrolan baru yang lebih segar."
 }
