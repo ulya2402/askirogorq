@@ -1,0 +1,9 @@
+name = "askirobot-alpha"
+main = "src/index.ts"
+compatibility_date = "2024-03-20"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "askirobot_alpha_db"
+database_id = "0e55681a-cd52-495d-90b8-d1cb51830f63"

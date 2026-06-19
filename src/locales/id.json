@@ -1,0 +1,8 @@
+{
+  "start": "Halo! Saya AskiRobot. Saya siap menjawab pertanyaan dan membantumu.",
+  "lang_menu": "Pilih bahasa Anda:",
+  "lang_changed": "Bahasa berhasil diubah ke Bahasa Indonesia.",
+  "limit_reached": "Kamu telah mencapai batas harian 20 pesan. Silakan kembali besok (00:00 UTC).",
+  "error": "Terjadi kesalahan. Silakan coba lagi nanti.",
+  "limit_info": "📊 **Info Penggunaan Harian**\n\n**Pesan Digunakan:** {count}/20\n**Reset Dalam:** {hours} jam {minutes} menit (pada 00:00 UTC)"
+}

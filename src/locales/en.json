@@ -1,0 +1,8 @@
+{
+  "start": "Hello! I am AskiRobot. I am ready to answer your questions and assist you.",
+  "lang_menu": "Select your language:",
+  "lang_changed": "Language has been changed to English.",
+  "limit_reached": "You have reached your daily limit of 20 messages. Please come back tomorrow (00:00 UTC).",
+  "error": "An error occurred. Please try again later.",
+  "limit_info": "📊 **Daily Usage Info**\n\n**Messages Used:** {count}/20\n**Reset In:** {hours}h {minutes}m (at 00:00 UTC)"
+}
